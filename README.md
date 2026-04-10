@@ -66,3 +66,13 @@ The app will be available at `http://localhost:5173`.
 | `pnpm build` | Type-check and build for production |
 | `pnpm preview` | Preview the production build locally |
 | `pnpm lint` | Run ESLint |
+
+## Testing
+
+Run the backend tests from `tt-cc-backend/`:
+
+```bash
+npm test
+```
+
+Tests use Node's built-in test runner, no extra dependencies required.
