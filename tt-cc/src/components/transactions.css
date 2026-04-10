@@ -1,0 +1,111 @@
+.transactions {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+  text-align: left;
+}
+
+.transactions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.transaction-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  transition: box-shadow 0.2s;
+}
+
+.transaction-card:hover {
+  box-shadow: var(--shadow);
+}
+
+.transaction-description {
+  color: var(--text-h);
+  font-size: 15px;
+}
+
+.transaction-amount {
+  font-family: var(--mono);
+  font-size: 15px;
+  color: var(--text-h);
+  background: var(--border);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.transaction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-top: 1px solid var(--border);
+  padding-top: 24px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-field label {
+  font-size: 13px;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.form-field input {
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-field input:focus {
+  border-color: var(--text-h);
+}
+
+.save-button {
+  align-self: flex-start;
+  padding: 8px 20px;
+  background: var(--text-h);
+  color: var(--bg);
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.save-button:hover {
+  opacity: 0.75;
+}
+
+.save-button:focus-visible {
+  outline: 2px solid var(--text-h);
+  outline-offset: 2px;
+}
+
+.save-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.form-error {
+  font-size: 13px;
+  color: #e05252;
+  margin: 0;
+}
